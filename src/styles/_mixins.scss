@@ -1,0 +1,44 @@
+@use 'variables' as *;
+
+@mixin flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@mixin flex-between {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+@mixin card {
+  background-color: $color-surface;
+  border-radius: $border-radius;
+  border: 1px solid $color-border;
+  padding: $spacing-lg;
+}
+
+@mixin btn {
+  background-color: $color-primary;
+  color: $color-bg;
+  border: none;
+  border-radius: $border-radius;
+  padding: $spacing-sm $spacing-lg;
+  font-weight: 600;
+  cursor: pointer;
+  &:hover { opacity: 0.85; }
+}
+
+@mixin input {
+  background-color: $color-surface-light;
+  border: 1px solid $color-border;
+  border-radius: $border-radius;
+  color: $color-text;
+  padding: $spacing-sm $spacing-md;
+  font-size: 0.9rem;
+  &:focus {
+    outline: none;
+    border-color: $color-primary;
+  }
+}

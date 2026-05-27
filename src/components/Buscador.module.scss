@@ -1,0 +1,43 @@
+@use '../styles/variables' as *;
+@use '../styles/mixins' as *;
+
+.container {
+  @include card;
+  display: flex;
+  flex-direction: column;
+  gap: $spacing-md;
+  h2 { color: $color-primary; font-size: 1.2rem; }
+}
+
+.row {
+  display: flex;
+  gap: $spacing-sm;
+}
+
+.input { @include input; flex: 1; }
+.btn { @include btn; }
+
+.lista {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  li { color: $color-text-secondary; font-size: 0.85rem; }
+}
+
+.resultado {
+  color: $color-primary;
+  font-size: 0.9rem;
+}
+
+.sugerencias {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  li {
+    color: $color-text-secondary;
+    font-size: 0.85rem;
+    padding: 2px 0;
+  }
+}
